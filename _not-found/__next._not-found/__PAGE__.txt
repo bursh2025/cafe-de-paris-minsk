@@ -1,26 +1,26 @@
 1:"$Sreact.fragment"
-2:"static/chunks/442-41acb3d987a57b9c.js"
-3:"static/chunks/app/layout-26eb348366f58739.js"
-4:I[4575,["442","$2","177","$3"],"default"]
-5:I[2607,["442","$2","177","$3"],"Header"]
-6:I[7121,[],""]
-7:I[4581,[],""]
-8:I[2607,["442","$2","177","$3"],"Footer"]
-9:I[3013,["442","$2","177","$3"],"default"]
-10:I[484,[],"OutletBoundary"]
+2:"static/chunks/735-e12ea3326d94127f.js"
+3:"static/chunks/app/layout-7f8aec6d10da66db.js"
+4:I[4132,["735","$2","177","$3"],"default"]
+5:I[951,["735","$2","177","$3"],"Header"]
+6:I[884,[],""]
+7:I[9538,[],""]
+8:I[951,["735","$2","177","$3"],"Footer"]
+9:I[6524,["735","$2","177","$3"],"default"]
+10:I[3473,[],"OutletBoundary"]
 11:"$Sreact.suspense"
 14:"ViewportBoundary"
-15:I[484,[],"$14"]
+15:I[3473,[],"$14"]
 16:"MetadataBoundary"
-17:I[484,[],"$16"]
-18:I[6869,[],"IconMark"]
-:HL["/cafe-de-paris-minsk/_next/static/css/8154468c2c8ab5c7.css","style"]
+17:I[3473,[],"$16"]
+18:I[8788,[],"IconMark"]
+:HL["/cafe-de-paris-minsk/_next/static/css/6faf285510e1b6d2.css","style"]
 b:X
 e:X
 e:C
 f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"error-page","children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"btn btn-cream","href":"/cafe-de-paris-minsk/","children":"На главную"}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
 c:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/8154468c2c8ab5c7.css","precedence":"next"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Перейти к содержанию"}],false,["$","$L5",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","section",null,{"className":"error-page","children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"btn btn-cream","href":"/cafe-de-paris-minsk/","children":"На главную"}]]}],[]]}]}],["$","$L8",null,{"demo":true}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L18","1",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"jPNzgR_akQUfiDp--_l01"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/6faf285510e1b6d2.css","precedence":"next"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Перейти к содержанию"}],false,["$","$L5",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","section",null,{"className":"error-page","children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"btn btn-cream","href":"/cafe-de-paris-minsk/","children":"На главную"}]]}],[]]}]}],["$","$L8",null,{"demo":true}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L18","1",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"_HSe4gWyJLPjUoOtYUi1k"}
 12:null
 b:300
 1a:true
