@@ -1,0 +1,78 @@
+1:"$Sreact.fragment"
+2:I[9546,[],""]
+3:I[9624,[],""]
+9:"static/chunks/673-92c9b0afe2235f9a.js"
+a:"static/chunks/74-0dd5a165243b8be5.js"
+b:"static/chunks/app/en/layout-8267d13df26cc302.js"
+c:I[1894,["673","$9","74","$a","723","$b"],"LocaleProvider"]
+d:I[2796,["673","$9","74","$a","723","$b"],"default"]
+e:I[7078,["673","$9","74","$a","723","$b"],"Header"]
+f:I[7078,["673","$9","74","$a","723","$b"],"Footer"]
+10:I[8393,["673","$9","74","$a","723","$b"],"default"]
+20:"ViewportBoundary"
+21:I[1587,[],"$20"]
+22:"MetadataBoundary"
+23:I[1587,[],"$22"]
+24:"$Sreact.suspense"
+25:I[9034,[],"IconMark"]
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
+5:X
+5:C
+6:X
+8:T41d,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  if (requested === "ru" || requested === "en") {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (language !== "ru" && language !== "en") {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => value === "ru" || value === "en");
+  }
+  if (language === "en") {
+    url.pathname = base + "/en" + route;
+    location.replace(url);
+  }
+})();
+15:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/catering-hero-sm.webp"}],"$L16"]
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"service-page","children":[["$","section",null,{"className":"service-cover","children":["$","div",null,{"className":"service-cover-inner","children":[["$","div",null,{"className":"service-cover-copy","children":[["$","a",null,{"className":"service-home","href":"/cafe-de-paris-minsk/en/","children":"Home"}],["$","h1",null,{"children":"Event catering"}],["$","p",null,{"children":"Bring the Café de Paris kitchen to your venue in Minsk. The team caters for private and business events, from morning coffee to wedding dinners."}],["$","a",null,{"className":"service-action","href":"#order","children":"Request an estimate"}]]}],["$","picture",null,{"className":"service-photo","children":"$15"}]]}]}],["$","div",null,{"className":"service-body","children":["$undefined","$L17","$undefined",["$L18","$L19"],"$L1a","$L1b","$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$6"}}]]
+12:[["children",{"s":{"n":"section","t":"d","k":"catering","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@13","v":"$5","s":"$6"},"c":"$Q14"}]]
+7:[["children",{"s":"en","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]]}],["$","body",null,{"children":["$","$Lc",null,{"lang":"en","children":[["$","$Ld",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Le",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}]]}],"p":"$@11","v":null,"s":"$6"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Event Catering in Minsk | Café de Paris"}],["$","meta","1",{"name":"description","content":"Receptions, seated dinners and coffee breaks at your venue. Explore menus and request an individual estimate."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/catering/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/catering/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/catering/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/catering/"}],["$","meta","7",{"property":"og:title","content":"Event Catering in Minsk | Café de Paris"}],["$","meta","8",{"property":"og:description","content":"Receptions, seated dinners and coffee breaks at your venue. Explore menus and request an individual estimate."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/catering/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Event Catering in Minsk | Café de Paris"}],["$","meta","20",{"name":"twitter:description","content":"Receptions, seated dinners and coffee breaks at your venue. Explore menus and request an individual estimate."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L25","24",{}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$6"}},"u":"$@27","b":"wQnKwlc7-vEFLu7mLXzK4"}
+2a:"static/chunks/142-23fd17577b471292.js"
+2b:"static/chunks/408-1e742c522564ddd1.js"
+2c:"static/chunks/app/en/%5Bsection%5D/page-78bedc05f9e1496e.js"
+2d:I[6526,["673","$9","142","$2a","408","$2b","304","$2c"],"default"]
+2e:I[1587,[],"OutletBoundary"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+16:["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/catering-hero.webp","alt":"Appetisers arranged on a tiered reception table","fetchPriority":"high","loading":"eager","decoding":"async"}]
+17:["$","nav",null,{"className":"service-index","aria-label":"On this page","children":["$undefined",[["$","a","Events we cater for",{"href":"#details-0","children":"Events we cater for"}],["$","a","Food and service",{"href":"#details-1","children":"Food and service"}]],["$","a",null,{"href":"#questions","children":"FAQ"}]]}]
+18:["$","section","Events we cater for",{"className":"service-section","id":"details-0","children":[["$","h2",null,{"children":"Events we cater for"}],["$","div",null,{"className":"service-entries","children":[["$","article","Corporate events",{"children":[["$","h3",null,{"children":"Corporate events"}],["$","p",null,{"children":"Plan a reception, opening, presentation or team dinner with a menu and service style suited to the occasion."}]]}],["$","article","Conferences",{"children":[["$","h3",null,{"children":"Conferences"}],["$","p",null,{"children":"Business breakfasts, coffee breaks and meals for delegates throughout the day."}]]}],["$","article","Birthdays",{"children":[["$","h3",null,{"children":"Birthdays"}],["$","p",null,{"children":"Choose canapés and drinks for a standing reception or a full seated celebration."}]]}],["$","article","Weddings",{"children":[["$","h3",null,{"children":"Weddings"}],["$","p",null,{"children":"Welcome drinks and appetisers after the ceremony, followed by a celebratory dinner."}]]}],["$","article","Coffee breaks",{"children":[["$","h3",null,{"children":"Coffee breaks"}],["$","p",null,{"children":"Coffee, tea, fresh pastries, desserts and light bites for meetings, seminars and training days."}]]}],["$","article","Hookah service",{"children":[["$","h3",null,{"children":"Hookah service"}],["$","p",null,{"children":"Add a separate lounge area with trained hookah staff to your event."}]]}]]}]]}]
+19:["$","section","Food and service",{"className":"service-section","id":"details-1","children":[["$","h2",null,{"children":"Food and service"}],["$","div",null,{"className":"service-entries","children":[["$","article","Your menu",{"children":[["$","h3",null,{"children":"Your menu"}],["$","p",null,{"children":"Start with a prepared menu or request a personal selection of hot and cold appetisers, miniature dishes and desserts. The team works out servings based on guest numbers and event duration."}]]}],["$","article","Tasting box",{"children":[["$","h3",null,{"children":"Tasting box"}],["$","p",null,{"children":"Try the appetisers and see how they are presented before choosing a menu. The tasting box is complimentary with a subsequent Café de Paris catering order."}]]}],["$","article","A chef at your venue",{"children":[["$","h3",null,{"children":"A chef at your venue"}],["$","p",null,{"children":"Invite a chef to your event. The team has international event experience, handles its own logistics and offers round-the-clock support."}]]}]]}]]}]
+28:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/tasting-sm.webp"}],["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/tasting.webp","alt":"Appetisers on a white tasting tray","loading":"lazy","decoding":"async"}]]
+29:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/hookah-sm.webp"}],["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/hookah.webp","alt":"A hookah for event service","loading":"lazy","decoding":"async"}]]
+1a:["$","div",null,{"className":"service-pair","children":[["$","figure",null,{"children":[["$","picture",null,{"className":"service-photo","children":"$28"}],["$","figcaption",null,{"children":"Tasting selection"}]]}],["$","figure",null,{"children":[["$","picture",null,{"className":"service-photo","children":"$29"}],["$","figcaption",null,{"children":"Hookah service"}]]}]]}]
+1b:["$","section",null,{"className":"service-section service-faq","id":"questions","children":[["$","h2",null,{"children":"Questions and answers"}],["$","div",null,{"children":[["$","details","How is the price calculated?",{"children":[["$","summary",null,{"children":"How is the price calculated?"}],["$","p",null,{"children":"The estimate depends on the menu, guest count, presentation, venue and extra services. Include the date, location, budget and preferred format."}]]}],["$","details","Which kind of service should I choose?",{"children":[["$","summary",null,{"children":"Which kind of service should I choose?"}],["$","p",null,{"children":"A standing reception works well for mingling, a banquet includes seated courses and a coffee break fits a pause in a business programme. The calculator also lets you request help choosing."}]]}],["$","details","Can the menu be tailored?",{"children":[["$","summary",null,{"children":"Can the menu be tailored?"}],["$","p",null,{"children":"Yes. The restaurant can adapt its menus to the occasion, guest preferences and budget."}]]}],["$","details","How do I request a proposal?",{"children":[["$","summary",null,{"children":"How do I request a proposal?"}],["$","p",null,{"children":"Use the event calculator or call the restaurant. Include the date, venue, number of guests and the food and services you have in mind."}]]}]]}]]}]
+1c:["$","$L2d",null,{"section":"catering","lang":"en","title":"Request an estimate","contact":"Tell us about your event, timing and budget. You can request an estimate before the date and guest count are final."}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","precedence":"next"}]
+1e:["$","$L2e",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+6:300
+2f:null
+27:true
+6:C
+13:"$undefined"
+11:"$undefined"
+4:"$undefined"
+26:"$undefined"
+1f:"$undefined"

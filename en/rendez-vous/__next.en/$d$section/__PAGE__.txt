@@ -1,45 +1,72 @@
 1:"$Sreact.fragment"
-2:I[884,[],""]
-3:I[9538,[],""]
-8:"static/chunks/735-e12ea3326d94127f.js"
-9:"static/chunks/129-ca243095cba3b6f1.js"
-a:"static/chunks/app/en/layout-e8fbf975dfbe01d9.js"
-b:I[193,["735","$8","129","$9","723","$a"],"LocaleProvider"]
-c:I[4132,["735","$8","129","$9","723","$a"],"default"]
-d:I[951,["735","$8","129","$9","723","$a"],"Header"]
-e:I[951,["735","$8","129","$9","723","$a"],"Footer"]
-f:I[2516,["735","$8","129","$9","723","$a"],"default"]
-14:"static/chunks/588-11d4c78e10f6d8be.js"
-15:"static/chunks/5-b70aa010e3dfb1ad.js"
-16:"static/chunks/app/en/%5Bsection%5D/page-6a0d7b7715cd5641.js"
-17:I[6409,["735","$8","588","$14","5","$15","304","$16"],"default"]
-1d:"ViewportBoundary"
-1e:I[3473,[],"$1d"]
-1f:"MetadataBoundary"
-20:I[3473,[],"$1f"]
-21:"$Sreact.suspense"
-22:I[8788,[],"IconMark"]
-:HL["/cafe-de-paris-minsk/_next/static/css/604b66105c23f4ff.css","style"]
+2:I[9546,[],""]
+3:I[9624,[],""]
+9:"static/chunks/673-92c9b0afe2235f9a.js"
+a:"static/chunks/74-0dd5a165243b8be5.js"
+b:"static/chunks/app/en/layout-8267d13df26cc302.js"
+c:I[1894,["673","$9","74","$a","723","$b"],"LocaleProvider"]
+d:I[2796,["673","$9","74","$a","723","$b"],"default"]
+e:I[7078,["673","$9","74","$a","723","$b"],"Header"]
+f:I[7078,["673","$9","74","$a","723","$b"],"Footer"]
+10:I[8393,["673","$9","74","$a","723","$b"],"default"]
+1b:"ViewportBoundary"
+1c:I[1587,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[1587,[],"$1d"]
+1f:"$Sreact.suspense"
+20:I[9034,[],"IconMark"]
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
 5:X
 5:C
 6:X
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"story-head","children":[["$","div",null,{"className":"story-content","children":[["$","p",null,{"className":"kicker light","children":"Rendez-vous · Dinner for two"}],["$","h1",null,{"children":"An evening to say yes"}],["$","p",null,{"className":"story-sub","children":"A table for two, soft lighting and a moment before the big question. Arrange the details in advance."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://632245.restoplace.ws/?lang=en","data-action":"booking_click","children":"Choose a table"}],["$","a",null,{"className":"btn btn-glass","href":"tel:+375291291111","data-action":"phone_click","children":"Discuss the details"}]]}]]}],["$","$L17",null,{"items":[{"file":"occasion","title":"A table for two","alt":"An intimate table setting for two in the evening light"},{"file":"champagne","title":"Champagne on ice","alt":"A chilled bottle in a silver ice bucket"},{"file":"salon","title":"The dining room at dusk","alt":"Lanterns above tables set for dinner in a bright room with tall arched windows"}]}]]}],"$L18","$L19"],["$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$6"}}]]
-11:[["children",{"s":{"n":"section","t":"d","k":"rendez-vous","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@12","v":"$5","s":"$6"},"c":"$Q13"}]]
-7:[["children",{"s":"en","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/604b66105c23f4ff.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(() => {\n  const url = new URL(location.href);\n  const base = \"/cafe-de-paris-minsk\";\n  const key = \"cafe-de-paris-language\";\n  const requested = url.searchParams.get(\"lang\");\n  if (requested === \"ru\" || requested === \"en\") {\n    try { localStorage.setItem(key, requested); } catch { return; }\n    url.searchParams.delete(\"lang\");\n    history.replaceState(history.state, \"\", url);\n    return;\n  }\n  const route = url.pathname.slice(base.length).replace(/\\/?$/, \"/\");\n  if (![\"/\",\"/menu/\",\"/brunch/\",\"/rendez-vous/\",\"/visit/\"].includes(route)) return;\n  let language;\n  try { language = localStorage.getItem(key); } catch {}\n  if (language !== \"ru\" && language !== \"en\") {\n    language = (navigator.languages?.length ? navigator.languages : [navigator.language])\n      .map(value => value?.toLowerCase().split(\"-\")[0])\n      .find(value => value === \"ru\" || value === \"en\");\n  }\n  if (language === \"en\") {\n    url.pathname = base + \"/en\" + route;\n    location.replace(url);\n  }\n})();\n"}}]}],["$","body",null,{"children":["$","$Lb",null,{"lang":"en","children":[["$","$Lc",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Ld",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}],["$","$Le",null,{"demo":true}],["$","$Lf",null,{}]]}]}]]}]]}],"p":"$@10","v":null,"s":"$6"},"c":"$Q11"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","1",{"name":"description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/rendez-vous/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/rendez-vous/"}],["$","meta","7",{"property":"og:title","content":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","8",{"property":"og:description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","20",{"name":"twitter:description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L22","24",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$6"}},"u":"$@24","b":"kqC74nEh3NTIsQMbINnlu"}
-25:I[275,["735","$8","588","$14","5","$15","304","$16"],"PhotoRail"]
-26:I[3473,[],"OutletBoundary"]
-:HL["/cafe-de-paris-minsk/_next/static/css/5857447afddf40da.css","style"]
-18:["$","section",null,{"className":"section-pad plan-evening","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker","children":"A proposal"}],["$","h2",null,{"children":"Plan your evening"}]]}],["$","div",null,{"className":"prose","children":[["$","p",null,{"children":"When booking, choose the date, time and a room for two. If you would prefer a quieter table, call the restaurant for help choosing one."}],["$","p",null,{"children":"Arrange the timing of dessert or Champagne in advance. The restaurant can confirm whether a special table setting is available and what any extras will cost."}]]}]]}]
-19:["$","section",null,{"className":"section-pad interior","children":[["$","div",null,{"className":"section-lead","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker","children":"Inside the restaurant"}],["$","h2",null,{"children":"Lighting and table settings"}],"$undefined"]}],"$undefined"]}],["$","$L25",null,{"label":"Evening atmosphere","items":[{"file":"occasion","title":"Стол на двоих","alt":"Камерная сервировка для двоих в вечернем свете","note":"Сервировка"},{"file":"champagne","title":"Шампанское на льду","alt":"Охлаждённая бутылка в металлическом ведёрке со льдом","note":"Детали вечера"},{"file":"salon","title":"Вечерний зал","alt":"Свет фонарей, высокие арочные окна и накрытые столы в светлом зале","note":"Интерьер"},{"file":"bar","title":"У барной стойки","alt":"Тёмное дерево, бокалы и тёплый свет над барной стойкой","note":"Бар"}]}]]}]
-1a:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/5857447afddf40da.css","precedence":"next"}]
-1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+8:T41d,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  if (requested === "ru" || requested === "en") {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (language !== "ru" && language !== "en") {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => value === "ru" || value === "en");
+  }
+  if (language === "en") {
+    url.pathname = base + "/en" + route;
+    location.replace(url);
+  }
+})();
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"story-head","children":[["$","div",null,{"className":"story-content","children":[["$","p",null,{"className":"kicker light","children":"Rendez-vous · Dinner for two"}],["$","h1",null,{"children":"An evening to say yes"}],["$","p",null,{"className":"story-sub","children":"A table for two, soft lighting and a moment before the big question. Arrange the details in advance."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://632245.restoplace.ws/?lang=en","data-action":"booking_click","children":"Choose a table"}],["$","a",null,{"className":"btn btn-glass","href":"tel:+375291291111","data-action":"phone_click","children":"Discuss the details"}]]}]]}],"$L15"]}],"$L16","$L17"],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$6"}}]]
+12:[["children",{"s":{"n":"section","t":"d","k":"rendez-vous","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@13","v":"$5","s":"$6"},"c":"$Q14"}]]
+7:[["children",{"s":"en","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]]}],["$","body",null,{"children":["$","$Lc",null,{"lang":"en","children":[["$","$Ld",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Le",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}]]}],"p":"$@11","v":null,"s":"$6"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","1",{"name":"description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/rendez-vous/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/rendez-vous/"}],["$","meta","7",{"property":"og:title","content":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","8",{"property":"og:description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/rendez-vous/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Dinner for Two and Proposals | Café de Paris, Minsk"}],["$","meta","20",{"name":"twitter:description","content":"Book a table for two and discuss the details of your proposal with the restaurant in advance."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L20","24",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$6"}},"u":"$@22","b":"wQnKwlc7-vEFLu7mLXzK4"}
+23:"static/chunks/142-23fd17577b471292.js"
+24:"static/chunks/408-1e742c522564ddd1.js"
+25:"static/chunks/app/en/%5Bsection%5D/page-78bedc05f9e1496e.js"
+26:I[5409,["673","$9","142","$23","408","$24","304","$25"],"default"]
+27:I[5995,["673","$9","142","$23","408","$24","304","$25"],"PhotoRail"]
+28:I[1587,[],"OutletBoundary"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+15:["$","$L26",null,{"items":[{"file":"occasion","title":"A table for two","alt":"An intimate table setting for two in the evening light"},{"file":"champagne","title":"Champagne on ice","alt":"A chilled bottle in a silver ice bucket"},{"file":"salon","title":"The dining room at dusk","alt":"Lanterns above tables set for dinner in a bright room with tall arched windows"}]}]
+16:["$","section",null,{"className":"section-pad plan-evening","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker","children":"A proposal"}],["$","h2",null,{"children":"Plan your evening"}]]}],["$","div",null,{"className":"prose","children":[["$","p",null,{"children":"When booking, choose the date, time and a room for two. If you would prefer a quieter table, call the restaurant for help choosing one."}],["$","p",null,{"children":"Arrange the timing of dessert or Champagne in advance. The restaurant can confirm whether a special table setting is available and what any extras will cost."}]]}]]}]
+17:["$","section",null,{"className":"section-pad interior","children":[["$","div",null,{"className":"section-lead","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker","children":"Inside the restaurant"}],["$","h2",null,{"children":"Lighting and table settings"}],"$undefined"]}],"$undefined"]}],["$","$L27",null,{"label":"Evening atmosphere","items":[{"file":"occasion","title":"Стол на двоих","alt":"Камерная сервировка для двоих в вечернем свете","note":"Сервировка"},{"file":"champagne","title":"Шампанское на льду","alt":"Охлаждённая бутылка в металлическом ведёрке со льдом","note":"Детали вечера"},{"file":"salon","title":"Вечерний зал","alt":"Свет фонарей, высокие арочные окна и накрытые столы в светлом зале","note":"Интерьер"},{"file":"bar","title":"У барной стойки","alt":"Тёмное дерево, бокалы и тёплый свет над барной стойкой","note":"Бар"}]}]]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","precedence":"next"}]
+19:["$","$L28",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
 6:300
-27:null
-24:true
+29:null
+22:true
 6:C
-12:"$undefined"
-10:"$undefined"
+13:"$undefined"
+11:"$undefined"
 4:"$undefined"
-23:"$undefined"
-1c:"$undefined"
+21:"$undefined"
+1a:"$undefined"

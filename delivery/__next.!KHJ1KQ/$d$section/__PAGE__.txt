@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+2:I[9546,[],""]
+3:I[9624,[],""]
+9:"static/chunks/673-92c9b0afe2235f9a.js"
+a:"static/chunks/74-0dd5a165243b8be5.js"
+b:"static/chunks/app/(ru)/layout-add7b2b6e492cfda.js"
+c:I[1894,["673","$9","74","$a","508","$b"],"LocaleProvider"]
+d:I[2796,["673","$9","74","$a","508","$b"],"default"]
+e:I[7078,["673","$9","74","$a","508","$b"],"Header"]
+f:I[7078,["673","$9","74","$a","508","$b"],"Footer"]
+10:I[8393,["673","$9","74","$a","508","$b"],"default"]
+1b:"ViewportBoundary"
+1c:I[1587,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[1587,[],"$1d"]
+1f:"$Sreact.suspense"
+20:I[9034,[],"IconMark"]
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
+5:X
+5:C
+6:X
+8:T41d,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  if (requested === "ru" || requested === "en") {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (language !== "ru" && language !== "en") {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => value === "ru" || value === "en");
+  }
+  if (language === "en") {
+    url.pathname = base + "/en" + route;
+    location.replace(url);
+  }
+})();
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","article",null,{"className":"delivery-page","children":["$L15","$L16"]}],"$L17"],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$6"}}]]
+12:[["children",{"s":{"n":"section","t":"d","k":"delivery","s":["_not-found","_global-error","en","robots.txt"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@13","v":"$5","s":"$6"},"c":"$Q14"}]]
+7:[["children",{"s":"(ru)","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","precedence":"next"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]]}],["$","body",null,{"children":["$","$Lc",null,{"lang":"ru","children":[["$","$Ld",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Перейти к содержанию"}],false,["$","$Le",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}]]}],"p":"$@11","v":null,"s":"$6"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Доставка — Café de Paris, Минск"}],["$","meta","1",{"name":"description","content":"Закажите блюда Café de Paris в Минске с доставкой Яндекс Ultima."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/delivery/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","meta","7",{"property":"og:title","content":"Доставка — Café de Paris, Минск"}],["$","meta","8",{"property":"og:description","content":"Закажите блюда Café de Paris в Минске с доставкой Яндекс Ultima."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"ru_BY"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris — французский ресторан в Минске"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Доставка — Café de Paris, Минск"}],["$","meta","20",{"name":"twitter:description","content":"Закажите блюда Café de Paris в Минске с доставкой Яндекс Ultima."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris — французский ресторан в Минске"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L20","24",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$6"}},"u":"$@22","b":"wQnKwlc7-vEFLu7mLXzK4"}
+26:I[1587,[],"OutletBoundary"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+15:["$","div",null,{"children":[["$","a",null,{"className":"back-home","href":"/cafe-de-paris-minsk/","children":"На главную"}],["$","h1",null,{"children":"Доставка"}],["$","p",null,{"children":"Закажите блюда Café de Paris с премиальной доставкой от сервиса Яндекс Ultima."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://eda.yandex.by/r/cafe_de_paris_by","children":"Заказать доставку"}],["$","a",null,{"href":"tel:+375291291111","children":"+375 29 129-11-11"}]]}]]}]
+23:[["$","source",null,{"media":"(max-width: 600px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-sm.webp"}],["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/delivery.webp","alt":"Рука в белой перчатке придерживает коробку Ultima на мраморном столе"}]]
+16:["$","picture",null,{"children":"$23"}]
+24:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-octopus-sm.webp"}],["$","img",null,{"loading":"lazy","src":"/cafe-de-paris-minsk/images/tilda/delivery-octopus.webp","alt":"Осьминог с оранжевым пюре на белой тарелке"}]]
+25:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-dessert-sm.webp"}],["$","img",null,{"loading":"lazy","src":"/cafe-de-paris-minsk/images/tilda/delivery-dessert.webp","alt":"Безе со свежими ягодами и мятой"}]]
+17:["$","div",null,{"className":"delivery-dishes","children":[["$","picture","delivery-octopus",{"children":"$24"}],["$","picture","delivery-dessert",{"children":"$25"}]]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","precedence":"next"}]
+19:["$","$L26",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+6:300
+27:null
+22:true
+6:C
+13:"$undefined"
+11:"$undefined"
+4:"$undefined"
+21:"$undefined"
+1a:"$undefined"

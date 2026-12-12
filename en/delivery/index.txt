@@ -1,0 +1,60 @@
+1:"$Sreact.fragment"
+2:I[9546,[],""]
+3:I[9624,[],""]
+7:"static/chunks/673-92c9b0afe2235f9a.js"
+8:"static/chunks/74-0dd5a165243b8be5.js"
+9:"static/chunks/app/en/layout-8267d13df26cc302.js"
+a:I[1894,["673","$7","74","$8","723","$9"],"LocaleProvider"]
+b:I[2796,["673","$7","74","$8","723","$9"],"default"]
+c:I[7078,["673","$7","74","$8","723","$9"],"Header"]
+d:I[7078,["673","$7","74","$8","723","$9"],"Footer"]
+e:I[8393,["673","$7","74","$8","723","$9"],"default"]
+12:I[1587,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[1587,[],"$15"]
+18:"MetadataBoundary"
+19:I[1587,[],"$18"]
+1b:I[1762,[],"default",1]
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+4:X
+6:T41d,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  if (requested === "ru" || requested === "en") {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (language !== "ru" && language !== "en") {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => value === "ru" || value === "en");
+  }
+  if (language === "en") {
+    url.pathname = base + "/en" + route;
+    location.replace(url);
+  }
+})();
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"section","t":"d","k":"delivery","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q10"}]]
+5:[["children",{"s":"en","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]]}],["$","body",null,{"children":["$","$La",null,{"lang":"en","children":[["$","$Lb",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Lc",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","en","delivery",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wQnKwlc7-vEFLu7mLXzK4"}
+4:C
+1c:[["$","source",null,{"media":"(max-width: 600px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-sm.webp"}],["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/delivery.webp","alt":"A gloved hand holding an Ultima box on a marble table"}]]
+1d:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-octopus-sm.webp"}],["$","img",null,{"loading":"lazy","src":"/cafe-de-paris-minsk/images/tilda/delivery-octopus.webp","alt":"Octopus with orange purée on a white plate"}]]
+1e:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/delivery-dessert-sm.webp"}],["$","img",null,{"loading":"lazy","src":"/cafe-de-paris-minsk/images/tilda/delivery-dessert.webp","alt":"Meringue with fresh berries and mint"}]]
+11:[["$","article",null,{"className":"delivery-page","children":[["$","div",null,{"children":[["$","a",null,{"className":"back-home","href":"/cafe-de-paris-minsk/en/","children":"Home"}],["$","h1",null,{"children":"Delivery"}],["$","p",null,{"children":"Order from Café de Paris with premium delivery by Yandex Ultima."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://eda.yandex.by/r/cafe_de_paris_by","children":"Order delivery"}],["$","a",null,{"href":"tel:+375291291111","children":"+375 29 129-11-11"}]]}]]}],["$","picture",null,{"children":"$1c"}]]}],["$","div",null,{"className":"delivery-dishes","children":[["$","picture","delivery-octopus",{"children":"$1d"}],["$","picture","delivery-dessert",{"children":"$1e"}]]}]]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:I[9034,[],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Delivery | Café de Paris, Minsk"}],["$","meta","1",{"name":"description","content":"Order Café de Paris dishes in Minsk with Yandex Ultima delivery."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/delivery/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/delivery/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/delivery/"}],["$","meta","7",{"property":"og:title","content":"Delivery | Café de Paris, Minsk"}],["$","meta","8",{"property":"og:description","content":"Order Café de Paris dishes in Minsk with Yandex Ultima delivery."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/delivery/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Delivery | Café de Paris, Minsk"}],["$","meta","20",{"name":"twitter:description","content":"Order Café de Paris dishes in Minsk with Yandex Ultima delivery."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L1f","24",{}]]

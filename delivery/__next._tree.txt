@@ -1,0 +1,6 @@
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"section","t":"d","k":"delivery","s":["_not-found","_global-error","en","robots.txt"]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"(ru)","h":262256,"c":"$Q2"}]]
+0:{"b":"wQnKwlc7-vEFLu7mLXzK4","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

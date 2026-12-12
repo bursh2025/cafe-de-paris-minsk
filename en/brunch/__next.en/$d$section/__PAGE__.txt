@@ -1,44 +1,70 @@
 1:"$Sreact.fragment"
-2:I[884,[],""]
-3:I[9538,[],""]
-8:"static/chunks/735-e12ea3326d94127f.js"
-9:"static/chunks/129-ca243095cba3b6f1.js"
-a:"static/chunks/app/en/layout-e8fbf975dfbe01d9.js"
-b:I[193,["735","$8","129","$9","723","$a"],"LocaleProvider"]
-c:I[4132,["735","$8","129","$9","723","$a"],"default"]
-d:I[951,["735","$8","129","$9","723","$a"],"Header"]
-e:I[951,["735","$8","129","$9","723","$a"],"Footer"]
-f:I[2516,["735","$8","129","$9","723","$a"],"default"]
-14:"static/chunks/588-11d4c78e10f6d8be.js"
-15:"static/chunks/5-b70aa010e3dfb1ad.js"
-16:"static/chunks/app/en/%5Bsection%5D/page-6a0d7b7715cd5641.js"
-17:I[6409,["735","$8","588","$14","5","$15","304","$16"],"default"]
-1c:"ViewportBoundary"
-1d:I[3473,[],"$1c"]
-1e:"MetadataBoundary"
-1f:I[3473,[],"$1e"]
-20:"$Sreact.suspense"
-21:I[8788,[],"IconMark"]
-:HL["/cafe-de-paris-minsk/_next/static/css/604b66105c23f4ff.css","style"]
+2:I[9546,[],""]
+3:I[9624,[],""]
+9:"static/chunks/673-92c9b0afe2235f9a.js"
+a:"static/chunks/74-0dd5a165243b8be5.js"
+b:"static/chunks/app/en/layout-8267d13df26cc302.js"
+c:I[1894,["673","$9","74","$a","723","$b"],"LocaleProvider"]
+d:I[2796,["673","$9","74","$a","723","$b"],"default"]
+e:I[7078,["673","$9","74","$a","723","$b"],"Header"]
+f:I[7078,["673","$9","74","$a","723","$b"],"Footer"]
+10:I[8393,["673","$9","74","$a","723","$b"],"default"]
+15:"static/chunks/142-23fd17577b471292.js"
+16:"static/chunks/408-1e742c522564ddd1.js"
+17:"static/chunks/app/en/%5Bsection%5D/page-78bedc05f9e1496e.js"
+18:I[5409,["673","$9","142","$15","408","$16","304","$17"],"default"]
+1d:"ViewportBoundary"
+1e:I[1587,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[1587,[],"$1f"]
+21:"$Sreact.suspense"
+22:I[9034,[],"IconMark"]
+:HL["/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","style"]
 5:X
 5:C
 6:X
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"story-head","children":[["$","div",null,{"className":"story-content","children":[["$","p",null,{"className":"kicker light","children":"Saturday and Sunday · 10:00–16:00"}],["$","h1",null,{"children":"Weekend brunch"}],["$","p",null,{"className":"story-sub","children":"A golden croque monsieur or a croque madame topped with an egg. Take your time on a weekend morning."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://632245.restoplace.ws/?lang=en","data-action":"booking_click","children":"Book a table"}],["$","a",null,{"className":"btn btn-glass","href":"#carte","children":"Brunch menu"}]]}]]}],["$","$L17",null,{"items":[{"file":"brunch","title":"Croque-madame","alt":"A toasted French sandwich topped with a fried egg"},{"file":"salon","title":"The dining room at dusk","alt":"Lanterns above tables set for dinner in a bright room with tall arched windows"},{"file":"bar","title":"At the bar","alt":"Dark wood and glassware under the warm lights of the bar"}]}]]}],"$L18"],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$6"}}]]
-11:[["children",{"s":{"n":"section","t":"d","k":"brunch","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@12","v":"$5","s":"$6"},"c":"$Q13"}]]
-7:[["children",{"s":"en","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/604b66105c23f4ff.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(() => {\n  const url = new URL(location.href);\n  const base = \"/cafe-de-paris-minsk\";\n  const key = \"cafe-de-paris-language\";\n  const requested = url.searchParams.get(\"lang\");\n  if (requested === \"ru\" || requested === \"en\") {\n    try { localStorage.setItem(key, requested); } catch { return; }\n    url.searchParams.delete(\"lang\");\n    history.replaceState(history.state, \"\", url);\n    return;\n  }\n  const route = url.pathname.slice(base.length).replace(/\\/?$/, \"/\");\n  if (![\"/\",\"/menu/\",\"/brunch/\",\"/rendez-vous/\",\"/visit/\"].includes(route)) return;\n  let language;\n  try { language = localStorage.getItem(key); } catch {}\n  if (language !== \"ru\" && language !== \"en\") {\n    language = (navigator.languages?.length ? navigator.languages : [navigator.language])\n      .map(value => value?.toLowerCase().split(\"-\")[0])\n      .find(value => value === \"ru\" || value === \"en\");\n  }\n  if (language === \"en\") {\n    url.pathname = base + \"/en\" + route;\n    location.replace(url);\n  }\n})();\n"}}]}],["$","body",null,{"children":["$","$Lb",null,{"lang":"en","children":[["$","$Lc",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Ld",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}],["$","$Le",null,{"demo":true}],["$","$Lf",null,{}]]}]}]]}]]}],"p":"$@10","v":null,"s":"$6"},"c":"$Q11"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","1",{"name":"description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/brunch/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/brunch/"}],["$","meta","7",{"property":"og:title","content":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","8",{"property":"og:description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","20",{"name":"twitter:description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L21","24",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$6"}},"u":"$@23","b":"kqC74nEh3NTIsQMbINnlu"}
-24:I[172,["735","$8","588","$14","5","$15","304","$16"],"default"]
-25:I[3473,[],"OutletBoundary"]
-:HL["/cafe-de-paris-minsk/_next/static/css/5857447afddf40da.css","style"]
-18:["$","$L24",null,{"brunchOnly":true}]
-19:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/5857447afddf40da.css","precedence":"next"}]
-1a:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:T41d,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  if (requested === "ru" || requested === "en") {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (language !== "ru" && language !== "en") {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => value === "ru" || value === "en");
+  }
+  if (language === "en") {
+    url.pathname = base + "/en" + route;
+    location.replace(url);
+  }
+})();
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"story-head","children":[["$","div",null,{"className":"story-content","children":[["$","p",null,{"className":"kicker light","children":"Saturday and Sunday · 10:00–16:00"}],["$","h1",null,{"children":"Weekend brunch"}],["$","p",null,{"className":"story-sub","children":"A golden croque monsieur or a croque madame topped with an egg. Take your time on a weekend morning."}],["$","div",null,{"className":"actions","children":[["$","a",null,{"className":"btn btn-cream","href":"https://632245.restoplace.ws/?lang=en","data-action":"booking_click","children":"Book a table"}],["$","a",null,{"className":"btn btn-glass","href":"#carte","children":"Brunch menu"}]]}]]}],["$","$L18",null,{"items":[{"file":"brunch","title":"Croque-madame","alt":"A toasted French sandwich topped with a fried egg"},{"file":"salon","title":"The dining room at dusk","alt":"Lanterns above tables set for dinner in a bright room with tall arched windows"},{"file":"bar","title":"At the bar","alt":"Dark wood and glassware under the warm lights of the bar"}]}]]}],"$L19"],["$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$6"}}]]
+12:[["children",{"s":{"n":"section","t":"d","k":"brunch","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@13","v":"$5","s":"$6"},"c":"$Q14"}]]
+7:[["children",{"s":"en","h":262256,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/feda14f20f20b334.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]]}],["$","body",null,{"children":["$","$Lc",null,{"lang":"en","children":[["$","$Ld",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],false,["$","$Le",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}]]}]]}],"p":"$@11","v":null,"s":"$6"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","1",{"name":"description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/brunch/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/brunch/"}],["$","meta","7",{"property":"og:title","content":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","8",{"property":"og:description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","9",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/en/brunch/"}],["$","meta","10",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","13",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Weekend Brunch in Minsk | Café de Paris"}],["$","meta","20",{"name":"twitter:description","content":"Saturday and Sunday from 10:00 to 16:00. Croque madame, croque monsieur and more at 8 Karla Marksa Street."}],["$","meta","21",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"Café de Paris, a French restaurant in Minsk"}],["$","link","23",{"rel":"icon","href":"/cafe-de-paris-minsk/monogram.svg"}],["$","$L22","24",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$6"}},"u":"$@24","b":"wQnKwlc7-vEFLu7mLXzK4"}
+25:I[4724,["673","$9","142","$15","408","$16","304","$17"],"default"]
+26:I[1587,[],"OutletBoundary"]
+:HL["/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","style"]
+19:["$","$L25",null,{"brunchOnly":true}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/a4660905f1ca61ac.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
 6:300
-26:null
-23:true
+27:null
+24:true
 6:C
-12:"$undefined"
-10:"$undefined"
+13:"$undefined"
+11:"$undefined"
 4:"$undefined"
-22:"$undefined"
-1b:"$undefined"
+23:"$undefined"
+1c:"$undefined"
