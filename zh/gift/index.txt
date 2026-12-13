@@ -1,0 +1,67 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+7:"static/chunks/590-aaa0ac1be82ccc4b.js"
+8:"static/chunks/608-3b7fa56718dc28ca.js"
+9:"static/chunks/447-74bc58460c5786ee.js"
+a:"static/chunks/app/zh/layout-eaa7ba0d2e300cbe.js"
+b:I[2809,["590","$7","608","$8","447","$9","878","$a"],"LocaleProvider"]
+c:I[5030,["590","$7","608","$8","447","$9","878","$a"],"Header"]
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:"$Sreact.suspense"
+1b:I[7123,[],"default",1]
+:HL["/cafe-de-paris-minsk/_next/static/css/4a2a0dd8886ad4f1.css","style"]
+:HL["/cafe-de-paris-minsk/_next/static/css/4664e349551be44d.css","style"]
+4:X
+6:T442,
+(() => {
+  const url = new URL(location.href);
+  const base = "/cafe-de-paris-minsk";
+  const key = "cafe-de-paris-language";
+  const requested = url.searchParams.get("lang");
+  const supported = ["ru","en","fr","zh"];
+  if (supported.includes(requested)) {
+    try { localStorage.setItem(key, requested); } catch { return; }
+    url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url);
+    return;
+  }
+  const route = url.pathname.slice(base.length).replace(/\/?$/, "/");
+  if (!["/","/home-a/","/home-b/","/menu/","/brunch/","/rendez-vous/","/visit/","/gift/","/catering/","/bankets/","/delivery/"].includes(route)) return;
+  let language;
+  try { language = localStorage.getItem(key); } catch {}
+  if (!supported.includes(language)) {
+    language = (navigator.languages?.length ? navigator.languages : [navigator.language])
+      .map(value => value?.toLowerCase().split("-")[0])
+      .find(value => supported.includes(value));
+  }
+  if (language && language !== "ru") {
+    url.pathname = base + "/" + language + route;
+    location.replace(url);
+  }
+})();
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L13","p":false,"v":null}}]]
+10:[["children",{"s":{"n":"section","t":"d","k":"gift","s":[]},"h":131584,"d":{"r":"$L11","p":false,"v":"$4"},"c":"$Q12"}]]
+5:[["children",{"s":"zh","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/4a2a0dd8886ad4f1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(() => {\n  const root = document.documentElement;\n  addEventListener(\"pointerdown\", () => {\n    root.dataset.focusInput = \"pointer\";\n  }, { capture: true, passive: true });\n  addEventListener(\"keydown\", event => {\n    if (event.key === \"Tab\") root.dataset.focusInput = \"keyboard\";\n  }, true);\n  addEventListener(\"click\", event => {\n    const trigger = event.target.closest?.('button[aria-haspopup=\"dialog\"]');\n    if (trigger && trigger !== document.activeElement) trigger.focus({ preventScroll: true });\n  }, true);\n})();\n"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('cafe-de-paris-theme')==='light')document.documentElement.dataset.theme='light'}catch{}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]]}],["$","body",null,{"children":["$","$Lb",null,{"lang":"zh","children":[["$","a",null,{"className":"skip","href":"#content","children":"跳至正文"}],false,["$","$Lc",null,{}],["$","main",null,{"id":"content","tabIndex":"-1","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$Ld","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],"$Le","$Lf"]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"}]]
+0:{"P":null,"c":["","zh","gift",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"-1XSF1XLVweczbnv56pdX"}
+1c:I[5030,["590","$7","608","$8","447","$9","878","$a"],"Footer"]
+1d:I[8790,["590","$7","608","$8","447","$9","878","$a"],"default"]
+1f:I[484,[],"OutletBoundary"]
+4:C
+d:["$","$L3",null,{}]
+e:["$","$L1c",null,{}]
+f:["$","$L1d",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1e",[["$","link","0",{"rel":"stylesheet","href":"/cafe-de-paris-minsk/_next/static/css/4664e349551be44d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
+22:"static/chunks/260-d16667c7940dad6e.js"
+23:"static/chunks/app/zh/%5Bsection%5D/page-3eb4f64f60b8888e.js"
+24:I[8739,["590","$7","608","$8","260","$22","989","$23"],"default"]
+21:[["$","source",null,{"media":"(max-width: 640px)","srcSet":"/cafe-de-paris-minsk/images/tilda/gift-hero-sm.webp"}],["$","img",null,{"src":"/cafe-de-paris-minsk/images/tilda/gift-hero.webp","alt":"白手套托着带封印的黑色礼品信封","fetchPriority":"high","loading":"eager","decoding":"async"}]]
+1e:["$","div",null,{"className":"service-page","children":[["$","section",null,{"className":"service-cover","children":[false,["$","div",null,{"className":"service-cover-inner","children":[["$","div",null,{"className":"service-cover-copy","children":[["$","a",null,{"className":"service-home","href":"/cafe-de-paris-minsk/zh/","children":"首页"}],["$","h1",null,{"children":"礼品卡"}],["$","p",null,{"children":"送一份 Café de Paris 用餐体验，让收礼人自由选择日期、同伴和喜欢的菜品。"}],["$","a",null,{"className":"service-action","href":"#order","children":"订购礼品卡"}]]}],["$","picture",null,{"className":"service-photo","children":"$21"}]]}]]}],["$","div",null,{"className":"service-body","children":[["$","dl",null,{"className":"service-facts","children":[["$","div","面额",{"children":[["$","dt",null,{"children":"面额"}],["$","dd",null,{"children":"100 BYN 起"}]]}],["$","div","有效期",{"children":[["$","dt",null,{"children":"有效期"}],["$","dd",null,{"children":"3个月"}]]}],["$","div","可选形式",{"children":[["$","dt",null,{"children":"可选形式"}],["$","dd",null,{"children":"2种形式"}]]}]]}],["$","nav",null,{"className":"service-index","aria-label":"本页内容","children":["$undefined",[["$","a","领取礼品卡",{"href":"#details-0","children":"领取礼品卡"}],["$","a","送礼场合",{"href":"#details-1","children":"送礼场合"}]],["$","a",null,{"href":"#questions","children":"常见问题"}]]}],"$undefined",[["$","section","领取礼品卡",{"className":"service-section","id":"details-0","children":[["$","h2",null,{"children":"领取礼品卡"}],["$","div",null,{"className":"service-entries","children":[["$","article","实体卡",{"children":[["$","h3",null,{"children":"实体卡"}],["$","p",null,{"children":"可到卡尔·马克思街8号自取，也可申请快递。"}]]}],["$","article","电子卡",{"children":[["$","h3",null,{"children":"电子卡"}],["$","p",null,{"children":"礼品卡和收据将通过电子邮件发送。请填写姓名、电话、邮箱、金额和卡片类型。"}]]}]]}]]}],["$","section","送礼场合",{"className":"service-section","id":"details-1","children":[["$","h2",null,{"children":"送礼场合"}],["$","div",null,{"className":"service-entries","children":[["$","article","生日",{"children":[["$","h3",null,{"children":"生日"}],["$","p",null,{"children":"邀请朋友、家人、伴侣、同事或上司共进午餐或晚餐。"}]]}],["$","article","送给他",{"children":[["$","h3",null,{"children":"送给他"}],["$","p",null,{"children":"适合个人庆祝活动，也可赠予商务伙伴。"}]]}],["$","article","送给她",{"children":[["$","h3",null,{"children":"送给她"}],["$","p",null,{"children":"可安排约会、与好友聚餐，或独享一个夜晚。"}]]}],["$","article","送给两人",{"children":[["$","h3",null,{"children":"送给两人"}],["$","p",null,{"children":"庆祝纪念日、婚礼或情人节，礼品卡金额由您决定。"}]]}],["$","article","送给同事和客户",{"children":[["$","h3",null,{"children":"送给同事和客户"}],["$","p",null,{"children":"如需定制包装或批量订购，请联系餐厅。"}]]}]]}]]}]],false,["$","section",null,{"className":"service-section service-faq","id":"questions","children":[["$","h2",null,{"children":"常见问题"}],["$","div",null,{"children":[["$","details","在哪里购买？价格是多少？",{"children":[["$","summary",null,{"children":"在哪里购买？价格是多少？"}],["$","p",null,{"children":"可在线或到店购买，按面额付款，100白俄罗斯卢布起。"}]]}],["$","details","礼品卡何时可用？",{"children":[["$","summary",null,{"children":"礼品卡何时可用？"}],["$","p",null,{"children":"购买之日起三个月内有效。"}]]}],["$","details","可以安排蛋糕、装饰或音乐吗？",{"children":[["$","summary",null,{"children":"可以安排蛋糕、装饰或音乐吗？"}],["$","p",null,{"children":"如需自带饮品、蛋糕或装饰，或安排主持、音乐及表演，请在预订前与餐厅商议。"}]]}]]}]]}],["$","$L24",null,{"section":"gift","lang":"zh","title":"订购礼品卡","contact":"请选择金额和领取方式，餐厅将联系您确认订单。"}]]}]]}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[6869,[],"IconMark"]
+1a:[["$","title","0",{"children":"礼品卡 · 明斯克 Café de Paris"}],["$","meta","1",{"name":"description","content":"电子或实体礼品卡，100白俄罗斯卢布起，购买之日起三个月内有效。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://bursh2025.github.io/cafe-de-paris-minsk/zh/gift/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://bursh2025.github.io/cafe-de-paris-minsk/gift/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://bursh2025.github.io/cafe-de-paris-minsk/en/gift/"}],["$","link","6",{"rel":"alternate","hrefLang":"fr","href":"https://bursh2025.github.io/cafe-de-paris-minsk/fr/gift/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh-Hans","href":"https://bursh2025.github.io/cafe-de-paris-minsk/zh/gift/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://bursh2025.github.io/cafe-de-paris-minsk/gift/"}],["$","meta","9",{"property":"og:title","content":"礼品卡 · 明斯克 Café de Paris"}],["$","meta","10",{"property":"og:description","content":"电子或实体礼品卡，100白俄罗斯卢布起，购买之日起三个月内有效。"}],["$","meta","11",{"property":"og:url","content":"https://bursh2025.github.io/cafe-de-paris-minsk/zh/gift/"}],["$","meta","12",{"property":"og:site_name","content":"Café de Paris"}],["$","meta","13",{"property":"og:locale","content":"zh_CN"}],["$","meta","14",{"property":"og:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","15",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Café de Paris，明斯克法式餐厅"}],["$","meta","19",{"property":"og:type","content":"website"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"礼品卡 · 明斯克 Café de Paris"}],["$","meta","22",{"name":"twitter:description","content":"电子或实体礼品卡，100白俄罗斯卢布起，购买之日起三个月内有效。"}],["$","meta","23",{"name":"twitter:image","content":"https://bursh2025.github.io/cafe-de-paris-minsk/social/cafe-de-paris.jpg"}],["$","meta","24",{"name":"twitter:image:alt","content":"Café de Paris，明斯克法式餐厅"}],["$","link","25",{"rel":"icon","href":"/cafe-de-paris-minsk/brand-icon.png"}],["$","$L25","26",{}]]
+20:null
