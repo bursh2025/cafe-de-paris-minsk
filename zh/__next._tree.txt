@@ -3,4 +3,4 @@
 :HL["/cafe-de-paris-minsk/images/cafe-de-paris.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"zh","h":112,"c":"$Q2"}]]
-0:{"b":"-1XSF1XLVweczbnv56pdX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1FiX3eBalEdvnWf0-aIxd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
