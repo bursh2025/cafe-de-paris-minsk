@@ -2,4 +2,4 @@
 :HL["/cafe-de-paris-minsk/journal.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"1FiX3eBalEdvnWf0-aIxd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6Gk24O5_KGX4X6IQ7Pf0Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
