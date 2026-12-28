@@ -1,7 +1,7 @@
-:HL["/cafe-de-paris-minsk/_next/static/css/a667ca6f8f6c0cba.css","style"]
-:HL["/cafe-de-paris-minsk/_next/static/css/5d45310de9aab735.css","style"]
+:HL["/cafe-de-paris-minsk/_next/static/css/23fd003924a51ed3.css","style"]
+:HL["/cafe-de-paris-minsk/_next/static/css/58795a4eb5b3ea46.css","style"]
 :HL["/cafe-de-paris-minsk/images/cafe-de-paris.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"section","t":"d","k":"home-a","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"fr","h":262256,"c":"$Q2"}]]
-0:{"b":"orSuyqZMbaBTjrKnB5pma","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"e92LNEDQUFcrRpMHoCfKn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
