@@ -2,6 +2,6 @@
 :HL["/cafe-de-paris-minsk/_next/static/css/58795a4eb5b3ea46.css","style"]
 :HL["/cafe-de-paris-minsk/journal.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"section","t":"d","k":"bankets","s":["_not-found","_global-error","journal","en","fr","robots.txt","sitemap.xml","zh"]},"h":131168,"c":"$Q3"}]]
-1:[["children",{"s":"(ru)","h":262256,"c":"$Q2"}]]
-0:{"b":"e92LNEDQUFcrRpMHoCfKn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+2:[["children",{"s":{"n":"section","t":"d","k":"bankets","s":["_not-found","_global-error","journal","en","fr","robots.txt","sitemap.xml","zh"]},"h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(ru)","h":262192,"c":"$Q2"}]]
+0:{"b":"gClJIJBkDC1mmKeMnoj3e","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
